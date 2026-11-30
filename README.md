@@ -11,10 +11,9 @@ npm run lint
 
 ## Going live
 
-1. **Set the domain.** Add `NEXT_PUBLIC_SITE_URL` (e.g. `https://kokoy.lk`, no trailing slash) to the
-   host's environment *before building*. It feeds canonical links, hreflang, the sitemap, robots.txt,
-   social previews and the structured data. On Vercel the production domain is used automatically if
-   it is not set; anywhere else the site falls back to `localhost`.
+1. **Domain.** The site lives at `https://www.kokoypoolclub.com` (set as `SITE.url` in
+   `src/lib/content.ts`; `kokoypoolclub.com` redirects there). It feeds canonical links, hreflang, the
+   sitemap, robots.txt, social previews and the structured data. `NEXT_PUBLIC_SITE_URL` overrides it.
 2. **Fill in the contact details** in `src/lib/content.ts`. WhatsApp and phone are set
    (+94 74 363 0607). Still to do: `email` (hidden while empty), the Google/Yandex map links, and
    the map pin in `src/components/ui/KokoyMap.tsx`.
