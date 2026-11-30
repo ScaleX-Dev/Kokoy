@@ -55,9 +55,9 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
       locale: lang === "ru" ? "ru_RU" : "en_GB",
       alternateLocale: lang === "ru" ? ["en_GB"] : ["ru_RU"],
       type: "website",
-      images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "KOKOY Pool Club, Unawatuna" }],
+      images: [{ url: "/og-kokoy.jpg", width: 1200, height: 630, alt: "KOKOY Pool Club, Unawatuna" }],
     },
-    twitter: { card: "summary_large_image", title: t.meta.title, description: t.meta.description, images: ["/og.jpg"] },
+    twitter: { card: "summary_large_image", title: t.meta.title, description: t.meta.description, images: ["/og-kokoy.jpg"] },
   };
 }
 

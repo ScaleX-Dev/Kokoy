@@ -19,7 +19,7 @@ function business(t: Dict, lang: Locale) {
     description: t.meta.description,
     url: abs(`/${lang}`),
     logo: abs("/brand/kokoy-logo-brown.png"),
-    image: [abs("/og.jpg"), abs(IMG.poolTropic), abs(IMG.brunchSpread), abs(IMG.cheers)],
+    image: [abs("/og-kokoy.jpg"), abs(IMG.poolTropic), abs(IMG.brunchSpread), abs(IMG.cheers)],
     // TODO(confirm): add streetAddress and "geo" (exact coordinates) once confirmed; a wrong pin
     // does more harm than none.
     address: {
